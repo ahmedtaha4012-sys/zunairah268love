@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MeriJaanZunairah 💖</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff0f5;
+  color: #333;
+  overflow-x: hidden;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3em;
+  color: #ff4d91;
+  margin-top: 50px;
+}
+
+h2 {
+  font-size: 1.5em;
+  color: #ff1a75;
+  margin-bottom: 20px;
+}
+
+.section {
+  max-width: 800px;
+  margin: 50px auto;
+  background: rgba(255,255,255,0.9);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+.btn {
+  display: block;
+  margin: 20px auto;
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: #ff4d91;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover { background: #ff1a75; }
+
+.hidden { display: none; }
+
+/* Typewriter */
+.typewriter {
+  overflow: hidden;
+  border-right: .15em solid #ff1a75;
+  white-space: nowrap;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+@keyframes blink-caret {
+  from, to { border-color: transparent; }
+  50% { border-color: #ff1a75; }
+}
+
+/* Floating hearts */
+.heart {
+  position: fixed;
+  font-size: 20px;
+  color: #ff4d91;
+  animation: float 6s infinite linear;
+  pointer-events: none;
+}
+@keyframes float {
+  0% { transform: translateY(100vh) translateX(0) rotate(0deg); opacity: 1;}
+  100% { transform: translateY(-100px) translateX(50px) rotate(360deg); opacity: 0;}
+}
+
+/* Timeline */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 20px;
+}
+.timeline-item {
+  background: #fff0f5;
+  padding: 15px 20px;
+  border-radius: 15px;
+  border-left: 5px solid #ff4d91;
+  font-size: 18px;
+}
+
+/* Countdown */
+#countdown {
+  font-size: 24px;
+  text-align: center;
+  margin-top: 15px;
+  color: #ff4d91;
+}
+</style>
+</head>
+<body>
+
+<!-- Floating hearts -->
+<script>
+setInterval(() => {
+  let heart = document.createElement('div');
+  heart.classList.add('heart');
+  heart.style.left = Math.random() * window.innerWidth + 'px';
+  heart.innerHTML = '❤️';
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
+}, 500);
+</script>
+
+<!-- 1️⃣ Intro Screen -->
+<div class="section" id="intro">
+  <div class="typewriter" style="animation: typing 4s steps(40,end), blink-caret 0.75s step-end infinite;">
+    For Zunairah 🤍 The girl who changed my life.
+  </div>
+  <button class="btn" onclick="enterWorld()">Enter our world</button>
+</div>
+
+<!-- 2️⃣ Our Story Timeline -->
+<div class="section hidden" id="storyTimeline">
+  <h2>Our Story Timeline</h2>
+  <div class="timeline">
+    <div class="timeline-item">22 May 2024 — The Beginning</div>
+    <div class="timeline-item">First I Love You</div>
+    <div class="timeline-item">First Real Hug (UK)</div>
+    <div class="timeline-item">9 December 2025 — Mangla Cruise Moment</div>
+    <div class="timeline-item">Ramadan — Our Next Chapter</div>
+  </div>
+  <p style="margin-top:20px; font-size:18px;">
+    The first time I said I love you, my heart was shaking but my soul was sure.
+  </p>
+</div>
+
+<!-- 3️⃣ Truth About You -->
+<div class="section hidden" id="truthYou">
+  <h2>To The Girl Who Thinks She’s Not Pretty</h2>
+  <p style="font-size:18px; line-height:1.6;">
+    You don’t see what I see.<br>
+    You don’t see the light in your smile.<br>
+    You don’t see how your eyes soften when you laugh.<br>
+    But I do.<br>
+    And I will keep reminding you until you believe it.
+  </p>
+</div>
+
+<!-- 4️⃣ Promise Section -->
+<div class="section hidden" id="promises">
+  <h2>My Promises To You</h2>
+  <ul style="font-size:18px; line-height:1.8;">
+    <li>I will love you until my last breath.</li>
+    <li>I will become a better man for us.</li>
+    <li>I will protect your heart.</li>
+    <li>I will marry you with honor.</li>
+    <li>I will take care of myself so I can take care of you.</li>
+  </ul>
+</div>
+
+<!-- 5️⃣ Cute Playful Section -->
+<div class="section hidden" id="cutePlayful">
+  <h2>Jaaaaaaaaaaaaaaaaannnnnnnn 🤍</h2>
+  <button class="btn" onclick="revealCute()">Click if you miss me</button>
+  <div id="cuteMessage" class="hidden" style="text-align:center; margin-top:15px; font-size:18px;">
+    I miss you more.<br>
+    You know… phir hard hai 😉
+  </div>
+</div>
+
+<!-- 6️⃣ Countdown Section -->
+<div class="section hidden" id="countdownSection">
+  <h2>Countdown to Ramadan</h2>
+  <p>Every second brings me closer to holding you again.</p>
+  <div id="countdown"></div>
+</div>
+
+<script>
+// Intro Button
+function enterWorld() {
+  document.getElementById('intro').style.display='none';
+  document.getElementById('storyTimeline').style.display='block';
+  document.getElementById('truthYou').style.display='block';
+  document.getElementById('promises').style.display='block';
+  document.getElementById('cutePlayful').style.display='block';
+  document.getElementById('countdownSection').style.display='block';
+}
+
+// Cute Playful Reveal
+function revealCute() {
+  document.getElementById('cuteMessage').style.display='block';
+}
+
+// Countdown Timer
+const countDate = new Date("Mar 10, 2026 00:00:00").getTime(); // Set Ramadan date
+let countdown = setInterval(() => {
+  const now = new Date().getTime();
+  const distance = countDate - now;
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance % (1000*60*60*24))/(1000*60*60));
+  const minutes = Math.floor((distance % (1000*60*60))/(1000*60));
+  const seconds = Math.floor((distance % (1000*60))/1000);
+
+  document.getElementById('countdown').innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+
+  if(distance < 0){
+    clearInterval(countdown);
+    document.getElementById('countdown').innerHTML = "We are together! 💖";
+  }
+}, 1000);
+</script>
+
+</body>
+</html>
